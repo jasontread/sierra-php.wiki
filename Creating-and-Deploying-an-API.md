@@ -72,6 +72,7 @@ The following global API annotations may be defined:
 * `@status-doc-skip` [condition] suppresses status related documentation for a specific condition or status code - multiple annotations may be specified - by default, all status conditions are documented (using method or global codes and descriptions)
 * `@swagger-auth` [name] for swagger generated API docs - identifies the name of an Authorization Object in the Resource Listing that all methods must adhere to. This tag may also be overridden at the method level
 * `@tag` [value] optional tag(s) to associate with this API - multiple tags may be defined - the first will be the primary
+* `@uri-prefix` [value] if set, and `url` is not specified, then the auto-generated API URL will include this value between the hostname and `/api`
 * `@url` [value] the base URL for the API - all API method routes are relative to this URL. If not specified, the URL is determined from the current request
 
 ### Class API Sample
