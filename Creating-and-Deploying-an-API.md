@@ -50,7 +50,7 @@ The following global API annotations may be defined:
 * `@contact-name` [value] optional contact name address for the API
 * `@contact-url` [value] optional contact URL address for the API
 * `@doc-swagger` [uri] URI that will trigger generation of a _Swagger API Declaration_ [as defined here](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md). The default URI trigger is `/swagger.json`. If annotation is used with no [uri] value, auto documentation will be disabled
-* `@doc-swagger` [uri] URI that will trigger generation of a _Swagger 2 API Declaration_ [as defined here](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md). The default URI trigger is `/swagger2.json`. If annotation is used with no [uri] value, auto documentation will be disabled
+* `@doc-swagger2` [uri] URI that will trigger generation of a _Swagger 2 API Declaration_ [as defined here](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md). The default URI trigger is `/swagger2.json`. If annotation is used with no [uri] value, auto documentation will be disabled
 * `@doc-mashape` [uri] URI that will trigger generation of a _Mashape_ XML API description [as defined here](https://www.mashape.com/docs/describe/overview-xml). The default URI trigger is `/mashape.xml`. If annotation is used with no [uri] value, auto documentation will be disabled
 * `@doc-tag` [value] optional tag(s) to associate with API documentation endpoints - multiple tags may be defined - the first will be the primary
 * `@docs` [value] URI for API documentation (e.g. /docs). If set, the `@docs-template` will be displayed when invoked
