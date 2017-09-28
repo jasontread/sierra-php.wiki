@@ -49,8 +49,8 @@ The following global API annotations may be defined:
 * `@contact-email` [value] optional contact email address for the API
 * `@contact-name` [value] optional contact name address for the API
 * `@contact-url` [value] optional contact URL address for the API
-* `@doc-swagger` [uri] URI that will trigger generation of a _Swagger API Declaration_ [as defined here](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md#52-api-declaration). The default URI trigger is `/swagger.json`. If annotation is used with no [uri] value, auto documentation will be disabled
-* `@doc-swagger2` If set, Swagger v2 documentation will be generated instead of v1
+* `@doc-swagger` [uri] URI that will trigger generation of a _Swagger API Declaration_ [as defined here](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md). The default URI trigger is `/swagger.json`. If annotation is used with no [uri] value, auto documentation will be disabled
+* `@doc-swagger` [uri] URI that will trigger generation of a _Swagger 2 API Declaration_ [as defined here](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/2.0.md). The default URI trigger is `/swagger2.json`. If annotation is used with no [uri] value, auto documentation will be disabled
 * `@doc-mashape` [uri] URI that will trigger generation of a _Mashape_ XML API description [as defined here](https://www.mashape.com/docs/describe/overview-xml). The default URI trigger is `/mashape.xml`. If annotation is used with no [uri] value, auto documentation will be disabled
 * `@doc-tag` [value] optional tag(s) to associate with API documentation endpoints - multiple tags may be defined - the first will be the primary
 * `@docs` [value] URI for API documentation (e.g. /docs). If set, the `@docs-template` will be displayed when invoked
@@ -60,9 +60,13 @@ The following global API annotations may be defined:
 * `@entity-exclude` [entity] [attr] This setting may be used to designate entity attributes that should be excluded from method responses and API documentation - multiple excludes may be defined
 * `@entity-include` [entity] [attr] This setting may be used to designate entity attributes that should be included in method responses and API documentation - multiple includes may be used - all other attributes will be excluded
 * `@entity-ref` [entity] [ref] if any of the API methods return entities, this annotation may be used to redefine how those entities are named in API documentation
+* `@external-docs-description` [val] optional description for the `@external-docs-url`
+* `@external-docs-url` [val] optional external documentation URL
 * `@format-date` [format] format string to use to convert date response values - if not specified, the application format will be used
 * `@format-time` [format] format string to use to convert time response values - if not specified the application format will be used
 * `@header` [header] [value] http headers to add or to remove (prefix headers to remove with `-`) for every API method call - multiple headers may be defined
+* `@license-name` [value] optional license name address for the API (e.g. MIT)
+* `@license-url` [value] optional license URL address for the API
 * `@max-execution-time` [value] the max execution time in seconds to permit for methods calls and documentation generation
 * `@memory-limit` [value] the memory limit to permit for method calls and documentation generation (e.g. `32m`)
 * `@name` [value] the name for this API (used in documentation) - if not specified, the class name will be used
