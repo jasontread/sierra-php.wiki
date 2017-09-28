@@ -46,6 +46,9 @@ The following global API annotations may be defined:
   * `request` [name] include method parameters and the request (get or post) value associated with [name] (e.g. `@cache-scope request apiToken`) - separate multiple cookie values with commas 
 * `@cache-ttl` [number] number of seconds to cache API method responses - the cache setting determines how/if the router performs local caching as well as use of http cache response headers (e.g. `cache-control`). This setting may be overridden by API methods. Use a value of `0` when API responses should not be cached locally or remotely (e.g. `Cache-Control: no-cache`). To suppress cache-control response headers, do not assign any value to this annotation - this is the default behavior
 * `@cache-ttl-doc` [number] number of seconds to allow generated API docs to be cached - default is 1 hour unless otherwise specified using this annotation
+* `@contact-email` [value] optional contact email address for the API
+* `@contact-name` [value] optional contact name address for the API
+* `@contact-url` [value] optional contact URL address for the API
 * `@doc-swagger` [uri] URI that will trigger generation of a _Swagger API Declaration_ [as defined here](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md#52-api-declaration). The default URI trigger is `/swagger.json`. If annotation is used with no [uri] value, auto documentation will be disabled
 * `@doc-swagger2` If set, Swagger v2 documentation will be generated instead of v1
 * `@doc-mashape` [uri] URI that will trigger generation of a _Mashape_ XML API description [as defined here](https://www.mashape.com/docs/describe/overview-xml). The default URI trigger is `/mashape.xml`. If annotation is used with no [uri] value, auto documentation will be disabled
@@ -76,6 +79,7 @@ The following global API annotations may be defined:
 * `@status-doc-skip` [condition] suppresses status related documentation for a specific condition or status code - multiple annotations may be specified - by default, all status conditions are documented (using method or global codes and descriptions)
 * `@swagger-auth` [name] for swagger generated API docs - identifies the name of an Authorization Object in the Resource Listing that all methods must adhere to. This tag may also be overridden at the method level
 * `@tag` [value] optional tag(s) to associate with this API - multiple tags may be defined - the first will be the primary
+* `@terms-of-service` [value] optional URL to a terms of service page for the API
 * `@uri-prefix` [value] if set, and `url` is not specified, then the auto-generated API URL will include this value between the hostname and `/api`
 * `@url` [value] the base URL for the API - all API method routes are relative to this URL. If not specified, the URL is determined from the current request
 
