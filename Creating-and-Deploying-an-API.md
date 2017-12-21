@@ -72,6 +72,7 @@ The following global API annotations may be defined:
 * `@name` [value] the name for this API (used in documentation) - if not specified, the class name will be used
 * `@singleton` [method] if the controller should be instantiated using a singleton method (as opposed to the `new` operator, this setting may specify the name of a static class method that should be used
 * `@skip-callback-param` don't show the callback parameter in method documentation
+* `@skip-date-params` don't show date parameters `format-date` or `use-date-object` in method documentation
 * `@status` [condition] [code] [description] the http status codes to use under various conditions. [description] is used in generated API documentation. The following conditions are supported:
   * `error` status code for an error conditions not already covered - default is `500 Internal Server Error`
   * `exception` status code for an uncaught exception (API method invocations are wrapped in try/catch) - default is `500 Internal Server Error`
@@ -145,6 +146,7 @@ Methods automatically inherit global API settings. The following method annotati
 * `@set-cookie` [name] if set, the return value will be set to a browser cookie using [name]
 * `@skip-api` if set - the method will be ignored
 * `@skip-callback-param` don't show the callback parameter in method documentation
+* `@skip-date-params` don't show date parameters `format-date` or `use-date-object` in method documentation
 * `@status` [condition] [code] [description] overrides default http status codes for given conditions (see documentation above)
 * `@status-doc-skip` [condition] suppresses status related documentation for a specific condition for this method
 * `@swagger-auth` [name] for swagger generated API docs - identifies the name of an Authorization Object in the Resource Listing that this methods must adhere to. May be used to override the global auth. If the global settings designate authorization (which covers all methods), but this method does not require it, [name] can be set to the value 'none'
