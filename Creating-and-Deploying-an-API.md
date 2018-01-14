@@ -120,7 +120,7 @@ Methods automatically inherit global API settings. The following method annotati
 * `@cache-ttl` [number] number of seconds to cache API method responses
 * `@content-type-other` [value] content-type to use for simple/primitive type API method responses - if not specified, `text/plain` will be used
 * `@doc-hidden` don't show this method in API docs
-* `@docs-function-conditional` If the API includes a `@docs-function` annotation, and that function returns an object, this annotation can be set to an attribute or function of that object the value of which must evaluation to TRUE in order for this API method to be included in the documentation
+* `@docs-function-conditional` If the API includes a `@docs-function` annotation, and that function returns an object, this annotation can be set to an attribute or function of that object the value of which must evaluation to TRUE in order for this API method to be included in the documentation. Examples: `@docs-function-conditional someProperty` => check `{docs-function}->someProperty`; ``@docs-function-conditional someMethod()` => check `{docs-function}->someMethod()`
 * `@error` [response] [code] [description] defines an exception case to trigger by a certain method response value - if the method response value is exactly equal (===) to [response], the http response code [code] will be used. If [response] is a string, it should be enclosed in quotes (e.g. `@error 'bad_response' 503 this is really bad`). [description] is used in API documentation
 * `@format-date` format string to use to convert date response values
 * `@format-time` format string to use to convert time response values
