@@ -135,7 +135,7 @@ Methods automatically inherit global API settings. The following method annotati
   * `int` or `integer`
   * `bool` or `boolean`
   * `date` a hybrid of the `string` type - parameter values will be validated and converted to a unix timestamp
-  * `timestamp` a hybrid of the `string` type - parameter values will be validated and converted to a unix timestamp
+  * `timestamp` a hybrid of the `string` type - parameter values will be validated and converted to a unix timestamp. If the return type is an entity, and the parameter corresponds with an attribute of that entity with the same name, the data type, default value, description, cardinality, required/optional and valid options can be automatically set for the parameter based on the corresponding entity attribute properties (unless overridden in the API function definition).
 * `@param-example` [name] [example value] an example value for the parameter - used in API documentation
 * `@param-options` [name] [options] a list of options for a parameter. [options] may be either a comma separated list, path to a properties file, or a PHP code snippet that sets an $options variable (code snippet should end with ;). These are used for parameter validation and API documentation
 * `@param-regex` [name] [regex] an optional regular expression to use to validate a parameter
