@@ -1,4 +1,4 @@
-Sierra APIs are defined, managed and deployed using a PHP class called an `API Controller`. This class uses Javadoc style commands and annotations to describe the API and is deployed using the `SRA_ApiRouter`:
+sierra-php APIs are defined, managed and deployed using a PHP class called an `API Controller`. This class uses Javadoc style commands and annotations to describe the API and is deployed using the `SRA_ApiRouter`:
 
     require_once('util/SRA_ApiRouter.php');
     if ($router =& SRA_ApiRouter::create()) $router->route();
