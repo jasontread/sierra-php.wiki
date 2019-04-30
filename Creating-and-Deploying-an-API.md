@@ -64,7 +64,7 @@ The following global API annotations may be defined:
 * `@external-docs-url` [val] optional external documentation URL
 * `@format-date` [format] format string to use to convert date response values - if not specified, the application format will be used
 * `@format-time` [format] format string to use to convert time response values - if not specified the application format will be used
-* `@header` [header] [value] http headers to add or to remove (prefix headers to remove with `-`) for every API method call - multiple headers may be defined
+* `@header` [header] [value] http headers to add or to remove (prefix headers to remove with `-`) for every API method call - multiple headers may be defined. [value] may also reference a key in the `$_SERVER` super global (e.g. `@header Access-Control-Allow-Origin HTTP_ORIGIN`), optionally with a fallback if not set separated by a pipe character (e.g. `@header Access-Control-Allow-Origin HTTP_ORIGIN|*`)
 * `@license-name` [value] optional license name address for the API (e.g. MIT)
 * `@license-url` [value] optional license URL address for the API
 * `@max-execution-time` [value] the max execution time in seconds to permit for methods calls and documentation generation
