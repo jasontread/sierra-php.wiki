@@ -67,6 +67,8 @@ The following global API annotations may be defined:
 * `@header` [header] [value] http headers to add or to remove (prefix headers to remove with `-`) for every API method call - multiple headers may be defined. [value] may also reference a key in the `$_SERVER` super global (e.g. `@header Access-Control-Allow-Origin HTTP_ORIGIN`), optionally with a fallback if not set separated by a pipe character (e.g. `@header Access-Control-Allow-Origin HTTP_ORIGIN|*`)
 * `@license-name` [value] optional license name address for the API (e.g. MIT)
 * `@license-url` [value] optional license URL address for the API
+* `@maintenance-file` [/path/to/file] If set and this file exists in the local file system, then any API requests will be responded to with the `@maintenance-status` code. In addition to the status code, the response header `sierra-api-maintenance` will be set
+* `@maintenance-status` [status code] The HTTP response code to use if `@maintenance-file` is present
 * `@max-execution-time` [value] the max execution time in seconds to permit for methods calls and documentation generation
 * `@memory-limit` [value] the memory limit to permit for method calls and documentation generation (e.g. `32m`)
 * `@name` [value] the name for this API (used in documentation) - if not specified, the class name will be used
