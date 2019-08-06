@@ -67,7 +67,7 @@ The following global API annotations may be defined:
 * `@header` [header] [value] http headers to add or to remove (prefix headers to remove with `-`) for every API method call - multiple headers may be defined. [value] may also reference a key in the `$_SERVER` super global (e.g. `@header Access-Control-Allow-Origin HTTP_ORIGIN`), optionally with a fallback if not set separated by a pipe character (e.g. `@header Access-Control-Allow-Origin HTTP_ORIGIN|*`)
 * `@license-name` [value] optional license name address for the API (e.g. MIT)
 * `@license-url` [value] optional license URL address for the API
-* `@maintenance-file` [/path/to/file] If set and this file exists in the local file system, then any API requests will be responded to with the `@maintenance-status` code. In addition to the status code, the response header `sierra-api-maintenance` will be set
+* `@maintenance-file` [/path/to/file] If set and this file exists in the local file system, then ANY API request will be responded to with `@maintenance-status` code. In addition to the status code, the response header `sierra-api-maintenance` will be set
 * `@maintenance-status` [status code] The HTTP response code to use if `@maintenance-file` is present
 * `@max-execution-time` [value] the max execution time in seconds to permit for methods calls and documentation generation
 * `@memory-limit` [value] the memory limit to permit for method calls and documentation generation (e.g. `32m`)
@@ -128,6 +128,8 @@ Methods automatically inherit global API settings. The following method annotati
 * `@format-time` format string to use to convert time response values
 * `@header` [header] [value] http headers to add or to remove (prefix headers to remove with `-`) for this API method call - multiple headers may be defined
 * `@http-method` [value] [nickname] / [summary] / [note] an http method to limit use of this this method to - if not specified, only `GET` will be used. Valid http methods are `GET`, `POST`, `PUT` and `DELETE`. Can be specified multiple times if a method should support multiple methods. [nickname], [summary] and [note] are optional descriptions for that specific HTTP method. [nickname] should be an alphanumeric value (underscores also allowed), [summary] must be 120 characters or less, [note] can be longer. In Swagger documentation [nickname] is required. If not specified, the http method followed by method name will be used (spaces replaced with underscores)
+* `@maintenance-file` [/path/to/file] If set and this file exists in the local file system, then requests for this API method will be responded to with `@maintenance-status` code. In addition to the status code, the response header `sierra-api-maintenance` will be set
+* `@maintenance-status` [status code] The HTTP response code to use if `@maintenance-file` is present
 * `@max-execution-time` [value] the max execution time in seconds to permit for this method
 * `@memory-limit` [value] the memory limit to permit for this method (e.g. `32m`)
 * `@name` [value] the name to use for this method in API documentation - if not specified, the method name (minus placeholders) will be used
